@@ -14,6 +14,7 @@ pod 'GrowingTextViewHandler', '~> 1.0.0'
 #Usage
 
 First create an instance of GrowingTextViewHandler. It takes an UITextView and its height constraint as arguments. You can specify the maximum and minimum number of lines. Then in the method "textViewDidChange" call the method resizeTextView  
+
       @interface ViewController ()<UITextViewDelegate>
 
       @property (weak, nonatomic) IBOutlet UITextView *textView;
