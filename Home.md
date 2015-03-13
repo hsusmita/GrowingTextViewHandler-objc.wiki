@@ -25,27 +25,12 @@ First create an instance of GrowingTextViewHandler. It takes an UITextView and i
      @implementation ViewController
 
      - (void)viewDidLoad {
-     [super viewDidLoad];
-     self.handler = [[GrowingTextViewHandler alloc]initWithTextView:self.textView withHeightConstraint:self.heightConstraint];
-     self.handler.minimumNumberOfLines = 3;
-     self.handler.maximumNumberOfLines = 10;
-   }
-   - (void)textViewDidChange:(UITextView *)textView {
-      [self.handler resizeTextViewWithAnimation:YES];
-   }
+       [super viewDidLoad];
+       self.handler = [[GrowingTextViewHandler alloc]initWithTextView:self.textView withHeightConstraint:self.heightConstraint];
+       self.handler.minimumNumberOfLines = 3;
+       self.handler.maximumNumberOfLines = 10;
+       }
 
-    var handler:GrowingTextViewHandler?
-    @IBOutlet weak var aTextView: UITextView!
-    @IBOutlet weak var heightConstraint: NSLayoutConstraint!
-    override func viewDidLoad() {
-      super.viewDidLoad()
-      self.handler = GrowingTextViewHandler(textView: self.aTextView!, heightConstraint: self.heightConstraint)
-      self.handler.minimumNumberOfLines = 2
-      self.handler.maximumNumberOfLines = 6
-    }
-
-    func textViewDidChange(textView: UITextView) {
-     self.handler?.resizeTextView(animated:true)
-    }
-
-
+     - (void)textViewDidChange:(UITextView *)textView {
+        [self.handler resizeTextViewWithAnimation:YES];
+      }
