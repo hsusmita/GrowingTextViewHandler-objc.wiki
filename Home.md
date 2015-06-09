@@ -35,3 +35,6 @@ First create an instance of GrowingTextViewHandler. It takes an UITextView and i
          [self.handler resizeTextViewWithAnimation:YES];
       }
      @end
+
+# Screenshots
+ <img src="https://cloud.githubusercontent.com/assets/3590619/8056375/1c37993a-0ec5-11e5-9a8b-1708ba2e4c6f.gif" width="400" display="inline-block">
